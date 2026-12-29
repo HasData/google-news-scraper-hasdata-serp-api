@@ -9,6 +9,10 @@ You can search by keyword, filter results by time, language, or region, scrape m
 
 It’s helpful for researchers, analysts, creators, and teams who need structured Google News data without writing code.
 
+The app reads Google's News tab through the [HasData Google SERP API](https://hasdata.com/apis/google-serp-api?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme-link) (`tbm=nws`), so you need a HasData API key to run it.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme-link) · [News response fields](https://docs.hasdata.com/apis/google-serp-api/rich-snippets/news-results?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme-link)
+
 ## 🚀 What This App Does
 
 [![Preview](media/serp.png)](https://news-scraper-from-serp.streamlit.app/)
