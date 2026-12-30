@@ -73,8 +73,8 @@ These examples are for **educational purposes** only. Learn more about [the lega
 
 ## 📎 More Resources
 
-* [Scraping Google News: The 2025 Python Guide](https://hasdata.com/blog/web-scraping-google-news?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme)
-* [HasData Google SERP API](https://hasdata.com/google-serp-api?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme)
+* [How to Build a Google News Scraper in Python](https://hasdata.com/blog/web-scraping-google-news?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme)
+* [HasData Google SERP API](https://hasdata.com/apis/google-serp-api?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme)
 * [Join the community on Discord](https://hasdata.com/join-discord?utm_source=github&utm_medium=syndication&utm_campaign=web-scraping-google-news&utm_content=google-news-scraper-hasdata-serp-api-readme)
 
 * [Star this repo if helpful ⭐](#)

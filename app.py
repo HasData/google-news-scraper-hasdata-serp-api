@@ -62,7 +62,12 @@ headers = {
 if "news_items" not in st.session_state:
     st.session_state.news_items = []
 
-if st.button("Scrape News") and api_key:
+clicked = st.button("Scrape News")
+if clicked and not api_key:
+    st.error("API Key is required.")
+elif clicked and not params.get("q", "").strip():
+    st.error("Enter a search query first.")
+elif clicked:
     news_items = []
     progress_bar = st.progress(0)
     for page in range(pages_to_scrape):
@@ -82,7 +87,12 @@ if st.button("Scrape News") and api_key:
                 })
             progress_bar.progress((page + 1) / pages_to_scrape)
         else:
-            st.error(f"Error fetching page {page + 1}: {response.status_code}")
+            try:
+                body = response.json()
+                detail = "; ".join(e.get("message", "") for e in body.get("errors", [])) or body.get("message", "")
+            except ValueError:
+                detail = response.text[:300]
+            st.error(f"Error fetching page {page + 1}: {response.status_code} {detail}".strip())
             break
     if news_items:
         st.session_state.news_items = news_items
